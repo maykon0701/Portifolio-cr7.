@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio Profissional de Maykon - Apresentação, Habilidades, Projetos e Contato.">
+    <title>Portfólio de Maykon</title>
+    <style>
+        /* Estilos globais */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            background: #121212;
+            color: #fff;
+        }
+        a {
+            text-decoration: none;
+            color: #1E90FF;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Cabeçalho */
+        header {
+            background: #1c1c1c;
+            color: #fff;
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 1px solid #333;
+        }
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.2em;
+            margin-bottom: 15px;
+        }
+
+        /* Foto no cabeçalho */
+        .foto-cabecalho {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+        .foto-cabecalho img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid #fff;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+        }
+
+        /* Container principal */
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        /* Seções */
+        section {
+            margin-bottom: 50px;
+        }
+        section h2 {
+            font-size: 2.4em;
+            color: #1E90FF;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        section p {
+            font-size: 1.2em;
+            color: #dcdcdc;
+        }
+
+        /* Habilidades */
+        .habilidades {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+        .habilidade {
+            background: #2a2a2a;
+            padding: 10px 15px;
+            border-radius: 6px;
+            border-left: 4px solid #1E90FF;
+            color: #dcdcdc;
+            font-size: 1.1em;
+            text-align: center;
+        }
+
+        /* Projetos */
+        .projetos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .projeto-card {
+            background: #1c1c1c;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+        }
+        .projeto-card h3 {
+            font-size: 1.8em;
+            color: #fff;
+            margin-bottom: 10px;
+        }
+        .projeto-card p {
+            margin-bottom: 15px;
+            color: #dcdcdc;
+        }
+        .projeto-card a {
+            display: inline-block;
+            background: #1E90FF;
+            color: #fff;
+            padding: 10px 15px;
+            border-radius: 5px;
+            font-size: 1.1em;
+            transition: background 0.3s;
+        }
+        .projeto-card a:hover {
+            background: #0056b3;
+        }
+
+        /* Depoimentos */
+        .depoimento {
+            background: #2a2a2a;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        .depoimento p {
+            font-style: italic;
+            color: #dcdcdc;
+        }
+        .depoimento span {
+            display: block;
+            margin-top: 10px;
+            text-align: right;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        /* Contato */
+        #contato {
+            text-align: center;
+            background: #1c1c1c;
+            color: #fff;
+            padding: 40px 20px;
+            border-radius: 8px;
+        }
+        #contato p {
+            font-size: 1.2em;
+            margin-bottom: 10px;
+        }
+        #contato a {
+            color: #FFD700;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        /* Rodapé */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #121212;
+            color: #dcdcdc;
+            border-top: 1px solid #333;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <h1>Maykon - Profissional de Vendas</h1>
+        <p>Transformando desafios em oportunidades</p>
+        <div class="foto-cabecalho">
+            <img src="https://media.licdn.com/dms/image/C4D03AQFw0XBRWWANQg/profile-displayphoto-shrink_800_800/0/1529061241954?e=2147483647&v=beta&t=x5R48HK5Cz0Gcj5pYrb1UzNxlOEbDEcmtd591Eq5-7o
+            " alt="Foto de Maykon" title="Maykon - Profissional de Vendas">
+        </div>
+        <p>Bem-vindo ao meu portfólio! Aqui você encontrará informações sobre minha trajetória, habilidades, projetos e como entrar em contato comigo.</p>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <div class="container">
+
+        <!-- Seção: Sobre Mim -->
+        <section id="sobre">
+            <h2>Sobre Mim</h2>
+            <p>Sou um profissional dedicado, com ampla experiência em vendas e atendimento ao cliente. Minha abordagem é focada em entender as necessidades dos clientes e oferecer soluções que gerem valor.</p>
+            <p><a href="curriculo.pdf" target="_blank">Baixar Currículo</a> | <a href="https://linkedin.com/in/maykon0701" target="_blank">LinkedIn</a></p>
+        </section>
+
+        <!-- Seção: Habilidades -->
+        <section id="habilidades">
+            <h2>Habilidades</h2>
+            <div class="habilidades">
+                <div class="habilidade">Comunicação</div>
+                <div class="habilidade">Negociação</div>
+                <div class="habilidade">Gestão de Relacionamentos</div>
+                <div class="habilidade">Planejamento Estratégico</div>
+                <div class="habilidade">Vendas B2B e B2C</div>
+            </div>
+        </section>
+
+        <!-- Seção: Projetos -->
+        <section id="projetos">
+            <h2>Projetos</h2>
+            <div class="projetos-grid">
+                <div class="projeto-card">
+                    <h3>Projeto 1</h3>
+                    <p>Desenvolvimento de estratégias de vendas para aumentar a retenção de clientes em 25%.</p>
+                    <a href="#">Ver Mais</a>
+                </div>
+                <div class="projeto-card">
+                    <h3>Projeto 2</h3>
+                    <p>Criação de campanhas de marketing digital para promover novos produtos.</p>
+                    <a href="#">Ver Mais</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção: Depoimentos -->
+        <section id="depoimentos">
+            <h2>Depoimentos</h2>
+            <div class="depoimento">
+                <p>"Maykon é um profissional incrível, sempre focado em resultados e com uma abordagem única para resolver problemas."</p>
+                <span>- Cliente Satisfeito</span>
+            </div>
+        </section>
+
+        <!-- Seção: Contato -->
+        <section id="contato">
+            <h2>Contato</h2>
+            <p>Email: <a href="mailto:maykon0701@exemplo.com">maykon0701@exemplo.com</a></p>
+            <p>LinkedIn: <a href="https://linkedin.com/in/maykon0701" target="_blank">maykon0701</a></p>
+            <p>Celular/WhatsApp: <a href="tel:+5511999999999">(11) 99999-9999</a></p>
+        </section>
+    </div>
+
+    <!-- Rodapé -->
+    <footer>
+        &copy; 2025 Maykon. Todos os direitos reservados.
+    </footer>
+</body>
+</html>
